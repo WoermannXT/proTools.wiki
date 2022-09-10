@@ -7,4 +7,4 @@ Output:
 - Single Char or Series of chars according the configured instr
 
 Example:
-charge('{(tag)0-2}-{A-C}+[tag]') 
+- charge('{(tag)0-2}-{A-C}+[tag]') 
