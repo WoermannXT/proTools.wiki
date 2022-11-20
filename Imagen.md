@@ -1,6 +1,6 @@
 ##  Imagen
 
-### Image ID Generator
+### imgHash (Image ID Generator) 
 visID: Visual ID to identify visually similar images
     8x8 mono image hash (64 bit, hexstr 16 byte)
 imgBMP: Serialized 16x16 rgb Bitmap (hexstr 768x2 byte) 
