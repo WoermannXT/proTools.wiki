@@ -1,15 +1,10 @@
+## Description:
 Chargen creates a series of chars according to the supplied configuration.
 
-Input:
-- instr
+## Requirements:
 
-Output:
-- Single Char or string according the configured instr
-
-Example:
+## Example:
 - charge('{(tag)0-2}-{A-C}+[tag]') 
-
-Result:
 - 0-A+0
 - 0-B+0
 - 0-C+0
@@ -19,4 +14,11 @@ Result:
 - 2-A+2
 - 2-B+2
 - 2-C+2
+
+
+## Input:
+- instr
+
+## Return:
+- Single Char or string according the configured instr
 
