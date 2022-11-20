@@ -1,4 +1,5 @@
 Welcome to the pTools wiki!
 
-This is a collection of tools made publicly available to expand its usage and to improve the quality of the code. 
+This is a collection of tools made publicly available to expand its usage and to improve the quality and quantity of this code.
+Please feel free to use or contribute as you like. No guarantee of funktionallity or support. 
 
