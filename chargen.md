@@ -1,5 +1,5 @@
 ## Description:
-Chargen creates a series of chars according to the supplied configuration.
+CharGen creates a series of chars according to the supplied configuration.
 
 ## Requirements:
 
