@@ -20,5 +20,5 @@ CharGen creates a series of chars according to the supplied configuration.
 - instr
 
 ## Return:
-- Single Char or string according the configured instr
+- Single char or string created according the configured instr
 
