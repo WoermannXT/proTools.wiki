@@ -3,7 +3,7 @@ Search and Replace script to apply multiple search and replace patterns across m
 Use the Config file to define all your S&Rs. 
 
 ## Requirements
-Notjing special. 
+Nothing special. 
 ## Examples
 
 ## Inputs
